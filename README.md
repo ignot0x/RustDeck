@@ -29,7 +29,7 @@ cargo test
 Installer (Inno Setup 6, `winget install JRSoftware.InnoSetup`):
 
 ```powershell
-.\installeruild.ps1   # target\installer\RustDeck-Setup-<version>.exe
+.\installer\build.ps1   # target\installer\RustDeck-Setup-<version>.exe
 ```
 
 The installer is per-user (no admin), installs to `%LOCALAPPDATA%\Programs\RustDeck`, optionally enables autostart and
